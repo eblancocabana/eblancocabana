@@ -27,7 +27,9 @@ benchmarks.
 
 ### [DiscoManagement](https://github.com/eblancocabana/DiscoManagement)
 
-C-based systems project focused on disk and file management concepts.
+C/C++ client-server project for nightclub event management, built with Winsock,
+SQLite, and a console-based workflow for tickets, reservations, users, and
+administrator operations.
 
 ## Technologies
 

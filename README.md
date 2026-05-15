@@ -39,3 +39,4 @@ C, C++, Java, Linux, Git, benchmarking, and ML evaluation pipelines.
 ## Contact
 
 - GitHub: [@eblancocabana](https://github.com/eblancocabana)
+- LinkedIn: [eblancocabana](https://www.linkedin.com/in/eblancocabana/)

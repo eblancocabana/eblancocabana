@@ -2,7 +2,7 @@
 
 Junior ML/AI Engineer focused on LLM training, AI systems, and data engineering.
 
-I am finishing a double degree in Computer Engineering and Data Science /
+I am a double degree graduate in Computer Engineering and Data Science /
 Artificial Intelligence at the University of Deusto. My strongest technical
 direction is AI systems for constrained hardware: native PyTorch training loops,
 low-VRAM LLM fine-tuning, LoRA/quantization, Triton kernels, benchmarking, and
